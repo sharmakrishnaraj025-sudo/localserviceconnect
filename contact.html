@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact the LocalConnect project team.">
+  <title>Contact | LocalConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <div data-site-header></div>
+  <main>
+    <section class="page-hero compact-hero"><div class="container page-hero-inner"><p class="eyebrow">GET IN TOUCH</p><h1>Let's start<br><em>a conversation.</em></h1><p>Have a question about the project or the service directory? Send a message using the form.</p><div class="breadcrumb"><a href="index.html">Home</a><span>/</span> Contact</div></div></section>
+    <section class="section container contact-layout">
+      <aside class="contact-aside"><p class="eyebrow">CONTACT DETAILS</p><h2>We'd like<br><em>to hear from you.</em></h2><p>Use this page for questions, feedback or general enquiries about the LocalConnect student project.</p><div class="contact-detail"><span>PROJECT</span><strong>LocalConnect</strong></div><div class="contact-detail"><span>PROJECT LEAD</span><strong>Krishna Sharma</strong></div><div class="contact-detail"><span>RESPONSE</span><strong>Form demo only</strong></div><div class="contact-callout">This form currently validates your message in the browser. It does not send or store submissions until a backend or form service is connected.</div></aside>
+      <section class="contact-form-panel"><p class="eyebrow">SEND A MESSAGE</p><h2>How can we help?</h2><form id="contactForm" class="form-stack">
+        <div class="form-two"><div class="form-field"><label for="contactName">Full name</label><input id="contactName" name="name" type="text" placeholder="Your name" autocomplete="name" required></div><div class="form-field"><label for="contactEmail">Email address</label><input id="contactEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div></div>
+        <div class="form-field"><label for="contactSubject">Subject</label><select id="contactSubject" name="subject" required><option value="">Choose a subject</option><option>General enquiry</option><option>Service directory</option><option>Provider information</option><option>Feedback</option><option>Other</option></select></div>
+        <div class="form-field"><label for="contactMessage">Your message</label><textarea id="contactMessage" name="message" rows="5" placeholder="Tell us how we can help..." required></textarea></div>
+        <button class="button button-dark" type="submit">Check message <span>↗</span></button><p id="contactFormMessage" class="form-message" role="status" aria-live="polite"></p>
+      </form></section>
+    </section>
+  </main>
+  <div data-site-footer></div>
+</body>
+</html>

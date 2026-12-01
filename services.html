@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse local service categories and provider information on LocalConnect.">
+  <title>Explore Services | LocalConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <div data-site-header></div>
+  <main>
+    <section class="page-hero"><div class="container page-hero-inner"><p class="eyebrow">EXPLORE THE DIRECTORY</p><h1>Find the right help<br><em>for the everyday.</em></h1><p>Browse service categories, search the directory and open a profile to review available information.</p><div class="breadcrumb"><a href="index.html">Home</a><span>/</span> Services</div></div></section>
+    <section class="section container directory-section">
+      <div class="directory-toolbar">
+        <div class="directory-search"><span>⌕</span><input type="search" id="directorySearch" placeholder="Search services or providers..." aria-label="Search services or providers"></div>
+        <select id="categoryFilter" aria-label="Filter by category"><option value="all">All categories</option><option value="plumbing">Plumbing</option><option value="electrical">Electrical</option><option value="cleaning">Home cleaning</option><option value="tutoring">Tutoring</option><option value="painting">Painting</option><option value="repairs">General repairs</option></select>
+      </div>
+            <div class="category-pills" id="categoryPills" role="group" aria-label="Quick category filters">
+        <button type="button" class="pill-btn is-active" data-category="all">All (36)</button>
+        <button type="button" class="pill-btn" data-category="plumbing">Plumbing</button>
+        <button type="button" class="pill-btn" data-category="cleaning">Home cleaning</button>
+        <button type="button" class="pill-btn" data-category="electrical">Electrical</button>
+        <button type="button" class="pill-btn" data-category="tutoring">Tutoring</button>
+        <button type="button" class="pill-btn" data-category="painting">Painting</button>
+        <button type="button" class="pill-btn" data-category="repairs">General repairs</button>
+      </div>
+
+      <div class="directory-heading"><div><p class="eyebrow">SERVICE PROVIDERS</p><h2>Explore your options</h2></div><p id="resultCount" aria-live="polite">Loading directory...</p></div>
+      <div class="provider-grid" id="providerGrid"></div>
+      <div class="empty-state" id="directoryEmpty" hidden><span>⌕</span><h3>No matches found</h3><p>Try a different search term or choose another category.</p><button class="button button-outline" id="clearFilters" type="button">Clear filters</button></div>
+      <p class="directory-note">Note: Sample provider names, service locations and example contact numbers (+91 90000 XXXXX) are configured for project demonstration.</p>
+    </section>
+  </main>
+  <div data-site-footer></div>
+</body>
+</html>

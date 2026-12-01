@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View a local service provider profile on LocalConnect.">
+  <title>Provider Profile | LocalConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <div data-site-header></div>
+  <main class="container provider-page">
+    <div class="breadcrumb provider-crumb"><a href="index.html">Home</a><span>/</span><a href="services.html">Services</a><span>/</span> Provider profile</div>
+    <section id="providerProfile" class="provider-profile-layout">
+      <div class="provider-profile-main">
+        <div class="profile-cover"><span>LOCALCONNECT / PROVIDER DIRECTORY</span><b>LC</b></div>
+        <div class="profile-main-content">
+          <div class="profile-title-row"><div><p class="eyebrow">LOCAL SERVICE PROFESSIONAL</p><h1 id="providerName">Loading provider...</h1><p id="providerCategory" class="profile-category"></p></div><span class="status-label"><i></i> Directory listing</span></div>
+          <p id="providerDescription" class="profile-description"></p>
+          <div class="profile-info-grid">
+            <div class="profile-info"><small>Service location</small><strong id="providerLocation"></strong></div>
+            <div class="profile-info"><small>Contact number</small><strong id="providerPhone"></strong></div>
+            <div class="profile-info"><small>Service type</small><strong id="providerServiceType"></strong></div>
+            <div class="profile-info"><small>Listing status</small><strong>Active sample profile</strong></div>
+          </div>
+          <div class="profile-actions"><a class="button button-dark" id="callProvider" href="contact.html">Contact provider <span>↗</span></a><button class="button button-outline" id="shareProvider" type="button">Share profile <span>↗</span></button></div>
+          <p class="profile-disclaimer">Please confirm a provider's identity, service details, pricing and availability directly before arranging any work.</p>
+        </div>
+      </div>
+      <aside class="provider-aside"><p class="eyebrow">BEFORE YOU CONNECT</p><h2>Good questions make for a better start.</h2><ul><li>Confirm the exact service required.</li><li>Ask about charges before work begins.</li><li>Agree on timing and service terms.</li><li>Verify contact details independently.</li></ul><a href="services.html" class="text-link">Browse other providers ↗</a></aside>
+    </section>
+    <section class="empty-state" id="providerNotFound" hidden><span>?</span><h2>Provider not found</h2><p>This profile may have moved or the link may be incomplete.</p><a href="services.html" class="button button-dark">Return to services</a></section>
+  </main>
+  <div data-site-footer></div>
+</body>
+</html>
